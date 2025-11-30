@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/quiz.js"></script>
+    <title>Quiz CSS - Concepts Avancés</title>
+</head>
+<body>
+    <nav>
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="projets.html">Projets</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="competences.html">Compétences</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="parcours.html">Parcours</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="stages.html">Stages</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="loisirs.html">Loisirs</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="vie_associative.html">Vie associative</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="temoignage.html">Témoignage</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="quiz.html">Quiz</a>
+            </li>
+        </ul>
+    </nav>
+    <section>
+        <div class="quiz-container">
+            <div class="hero-card">
+                <h1 class="text-center mb-4">Quiz CSS - Concepts Avancés</h1>
+                <form id="quizForm">
+                    <h4>1. Que fait la propriété <code>background-attachment: fixed;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q1a" name="q1" value="a">
+                        <label for="q1a">a) L'image de fond se redimensionne automatiquement</label><br>
+                        <input type="radio" id="q1b" name="q1" value="b">
+                        <label for="q1b">b) L'image de fond reste fixe pendant le défilement</label><br>
+                        <input type="radio" id="q1c" name="q1" value="c">
+                        <label for="q1c">c) L'image de fond se répète sur toute la page</label><br>
+                    </div>
+                    <br>
+
+                    <h4>2. À quoi sert <code>content: "";</code> dans un pseudo-élément ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q2a" name="q2" value="a">
+                        <label for="q2a">a) Pour créer un conteneur vide nécessaire au pseudo-élément</label><br>
+                        <input type="radio" id="q2b" name="q2" value="b">
+                        <label for="q2b">b) Pour supprimer le contenu existant</label><br>
+                        <input type="radio" id="q2c" name="q2" value="c">
+                        <label for="q2c">c) Pour ajouter un espace invisible</label><br>
+                    </div>
+                    <br>
+
+                    <h4>3. Que fait <code>body::before</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q3a" name="q3" value="a">
+                        <label for="q3a">a) Supprime le contenu du body</label><br>
+                        <input type="radio" id="q3b" name="q3" value="b">
+                        <label for="q3b">b) Crée un pseudo-élément avant le contenu du body</label><br>
+                        <input type="radio" id="q3c" name="q3" value="c">
+                        <label for="q3c">c) Change la couleur de fond du body</label><br>
+                    </div>
+                    <br>
+
+                    <h4>4. Que fait <code>z-index: -1;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q4a" name="q4" value="a">
+                        <label for="q4a">a) Place l'élément derrière tous les autres éléments</label><br>
+                        <input type="radio" id="q4b" name="q4" value="b">
+                        <label for="q4b">b) Place l'élément au premier plan</label><br>
+                        <input type="radio" id="q4c" name="q4" value="c">
+                        <label for="q4c">c) Cache complètement l'élément</label><br>
+                    </div>
+                    <br>
+
+                    <h4>5. Que fait <code>box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q5a" name="q5" value="a">
+                        <label for="q5a">a) Ajoute une bordure noire autour de l'élément</label><br>
+                        <input type="radio" id="q5b" name="q5" value="b">
+                        <label for="q5b">b) Crée une ombre portée sous l'élément</label><br>
+                        <input type="radio" id="q5c" name="q5" value="c">
+                        <label for="q5c">c) Change la couleur de fond de l'élément</label><br>
+                    </div>
+                    <br>
+
+                    <h4>6. À quoi sert <code>transition: 0.3s;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q6a" name="q6" value="a">
+                        <label for="q6a">a) Retarde l'affichage de l'élément de 0.3 secondes</label><br>
+                        <input type="radio" id="q6b" name="q6" value="b">
+                        <label for="q6b">b) Anime les changements de propriétés CSS en 0.3 secondes</label><br>
+                        <input type="radio" id="q6c" name="q6" value="c">
+                        <label for="q6c">c) Fait disparaître l'élément après 0.3 secondes</label><br>
+                    </div>
+                    <br>
+
+                    <h4>7. Que fait <code>transform: translateY(-2px);</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q7a" name="q7" value="a">
+                        <label for="q7a">a) Déplace l'élément de 2 pixels vers le haut</label><br>
+                        <input type="radio" id="q7b" name="q7" value="b">
+                        <label for="q7b">b) Réduit la hauteur de l'élément de 2 pixels</label><br>
+                        <input type="radio" id="q7c" name="q7" value="c">
+                        <label for="q7c">c) Fait tourner l'élément de 2 degrés</label><br>
+                    </div>
+                    <br>
+
+                    <h4>8. Que signifie <code>margin: 20px auto;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q8a" name="q8" value="a">
+                        <label for="q8a">a) 20px de marge partout et centrage automatique</label><br>
+                        <input type="radio" id="q8b" name="q8" value="b">
+                        <label for="q8b">b) 20px de marge haut/bas et centrage horizontal automatique</label><br>
+                        <input type="radio" id="q8c" name="q8" value="c">
+                        <label for="q8c">c) Marge automatique de 20px selon la taille de l'écran</label><br>
+                    </div>
+                    <br>
+
+                    <h4>9. À quoi sert <code>flex: 1;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q9a" name="q9" value="a">
+                        <label for="q9a">a) Définit la largeur fixe à 1 pixel</label><br>
+                        <input type="radio" id="q9b" name="q9" value="b">
+                        <label for="q9b">b) Limite l'élément à 1% de la largeur du conteneur</label><br>
+                        <input type="radio" id="q9c" name="q9" value="c">
+                        <label for="q9c">c) Permet à l'élément de grandir et occuper l'espace disponible</label><br>
+                    </div>
+                    <br>
+
+                    <h4>10. Que fait <code>backdrop-filter: blur(10px);</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q10a" name="q10" value="a">
+                        <label for="q10a">a) Floute le contenu de l'élément</label><br>
+                        <input type="radio" id="q10b" name="q10" value="b">
+                        <label for="q10b">b) Floute le contenu derrière l'élément</label><br>
+                        <input type="radio" id="q10c" name="q10" value="c">
+                        <label for="q10c">c) Rend l'élément transparent</label><br>
+                    </div>
+                    <br>
+
+                    <h4>11. À quoi sert <code>object-fit: cover;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q11a" name="q11" value="a">
+                        <label for="q11a">a) Redimensionne l'image pour remplir le conteneur en gardant les proportions</label><br>
+                        <input type="radio" id="q11b" name="q11" value="b">
+                        <label for="q11b">b) Étire l'image pour remplir exactement le conteneur</label><br>
+                        <input type="radio" id="q11c" name="q11" value="c">
+                        <label for="q11c">c) Centre l'image dans son conteneur</label><br>
+                    </div>
+                    <br>
+
+                    <h4>12. Que fait <code>font-size: 1.3rem;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q12a" name="q12" value="a">
+                        <label for="q12a">a) Définit la taille de police à 1.3 pixels</label><br>
+                        <input type="radio" id="q12b" name="q12" value="b">
+                        <label for="q12b">b) Définit la taille de police relative à l'élément racine (1.3 fois)</label><br>
+                        <input type="radio" id="q12c" name="q12" value="c">
+                        <label for="q12c">c) Définit la taille de police à 13%</label><br>
+                    </div>
+                    <br>
+
+                    <h4>13. Que fait <code>overflow: hidden;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q13a" name="q13" value="a">
+                        <label for="q13a">a) Cache le contenu qui dépasse les limites du conteneur</label><br>
+                        <input type="radio" id="q13b" name="q13" value="b">
+                        <label for="q13b">b) Cache complètement l'élément</label><br>
+                        <input type="radio" id="q13c" name="q13" value="c">
+                        <label for="q13c">c) Ajoute des barres de défilement automatiquement</label><br>
+                    </div>
+                    <br>
+
+                    <h4>14. Que signifie <code>display: flex; flex-direction: column;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q14a" name="q14" value="a">
+                        <label for="q14a">a) Organise les enfants horizontalement en colonnes</label><br>
+                        <input type="radio" id="q14b" name="q14" value="b">
+                        <label for="q14b">b) Organise les enfants verticalement les uns sous les autres</label><br>
+                        <input type="radio" id="q14c" name="q14" value="c">
+                        <label for="q14c">c) Crée un tableau avec des colonnes flexibles</label><br>
+                    </div>
+                    <br>
+
+                    <h4>15. À quoi sert <code>flex-grow: 1;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q15a" name="q15" value="a">
+                        <label for="q15a">a) Fixe la taille de l'élément à 1 unité</label><br>
+                        <input type="radio" id="q15b" name="q15" value="b">
+                        <label for="q15b">b) Limite la croissance de l'élément à 1%</label><br>
+                        <input type="radio" id="q15c" name="q15" value="c">
+                        <label for="q15c">c) Permet à l'élément de grandir pour occuper l'espace disponible</label><br>
+                    </div>
+                    <br>
+
+                    <h4>16. Que fait <code>grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q16a" name="q16" value="a">
+                        <label for="q16a">a) Crée des colonnes de largeur fixe 60px</label><br>
+                        <input type="radio" id="q16b" name="q16" value="b">
+                        <label for="q16b">b) Crée des colonnes adaptatives d'au minimum 60px qui s'ajustent automatiquement</label><br>
+                        <input type="radio" id="q16c" name="q16" value="c">
+                        <label for="q16c">c) Crée exactement 60 colonnes de taille égale</label><br>
+                    </div>
+                    <br>
+
+                    <h4>17. À quoi sert <code>object-fit: contain;</code> ?</h4>
+                    <br>
+                    <div class="quiz-responses">
+                        <input type="radio" id="q17a" name="q17" value="a">
+                        <label for="q17a">a) Redimensionne l'image pour qu'elle soit entièrement visible dans son conteneur</label><br>
+                        <input type="radio" id="q17b" name="q17" value="b">
+                        <label for="q17b">b) Étire l'image pour remplir complètement le conteneur</label><br>
+                        <input type="radio" id="q17c" name="q17" value="c">
+                        <label for="q17c">c) Centre l'image et la rogne si nécessaire</label><br>
+                    </div>
+                    <br>
+
+                    <input type="submit" value="Soumettre" class="btn_contact" onclick="verif(); return false;">
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <ul>
+            <li><a href="https://www.linkedin.com/in/walha-med-ali/" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com/M3dnux" target="_blank">GitHub</a></li>
+        </ul>
+        <p>&copy; 2025 M3dnux - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
